@@ -65,7 +65,7 @@
     pasystray
     dunst
     haskellPackages.xmobar # TODO: Remove after fully switching to taffybar.
-    taffybar
+    # taffybar # Broken in unstable
     haskellPackages.status-notifier-item # For status-notifier-watcher (used by taffybar sniTray)
     polybar
     # audacity # Broken in unstable https://github.com/NixOS/nixpkgs/issues/572942
