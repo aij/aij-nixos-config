@@ -8,10 +8,10 @@
     },
     "stable": {
       "locked": {
-        "lastModified": 1795981912,
-        "narHash": "sha256-1Bll5SpCL1JdZpsbr03K+ww8VcRL9VxNSTZ2dqQyefE=",
-        "rev": "2c3977c4136ac3d5ef50a09d0124986e9e4ad2a4",
-        "revCount": 1019739,
+        "lastModified": 1796455029,
+        "narHash": "sha256-2MwVzdTX24nRnL8iznC0UgtIv98ebiF3aL1xWevpzwU=",
+        "rev": "6c740073a9e48e154c6df091117249e42cfae3b4",
+        "revCount": 1019960,
         "type": "git",
         "url": "file:stable"
       },
