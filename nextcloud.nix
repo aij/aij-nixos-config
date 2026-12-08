@@ -21,6 +21,7 @@
 
   services.postgresql = {
     enable = true;
+    package = pkgs.postgresql_18;
     ensureDatabases = [ "nextcloud" ];
     ensureUsers = [
       {
@@ -35,6 +36,10 @@
     requires = [ "postgresql.service" ];
     after = [ "postgresql.service" ];
   };
+
+  environment.systemPackages = with pkgs; [
+    postgresql_18
+  ];
 
   system.stateVersion = "22.11";
 }
