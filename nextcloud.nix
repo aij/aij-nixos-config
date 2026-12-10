@@ -7,7 +7,7 @@
     hostName = "nextcloud.mrph.org";
     config = {
       extraTrustedDomains = [
-        "m2.mrph.org.beta.tailscale.net"
+        "m2.chaco-rigel.ts.net"
         # "m2"
       ];
       dbtype = "pgsql";
