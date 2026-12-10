@@ -3,11 +3,11 @@
 
   services.nextcloud = {
     enable = true;
-    package = pkgs.nextcloud33;
+    package = pkgs.nextcloud34;
     hostName = "nextcloud.mrph.org";
     config = {
       extraTrustedDomains = [
-        "m2.mrph.org.beta.tailscale.net"
+        "m2.chaco-rigel.ts.net"
         # "m2"
       ];
       dbtype = "pgsql";
@@ -19,6 +19,7 @@
 
   services.postgresql = {
     enable = true;
+    package = pkgs.postgresql_18;
     ensureDatabases = [ "nextcloud" ];
     ensureUsers = [
       {
@@ -33,6 +34,10 @@
     requires = [ "postgresql.service" ];
     after = [ "postgresql.service" ];
   };
+
+  environment.systemPackages = with pkgs; [
+    postgresql_18
+  ];
 
   system.stateVersion = "22.11";
 }
